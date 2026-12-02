@@ -1,3 +1,5 @@
+![👋 Hi, my name is Shristi Dhungel](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/79731568097599.5b50bca477735.jpg)
+
 # 👋 Hi, I'm Shristi Dhungel
 
 **💻 Web Developer | Frontend & Full-Stack | Building clean, fast, user-friendly websites**
@@ -14,7 +16,7 @@ I design and build responsive, accessible web applications, from polished interf
 - 🌱 Learning: **TypeScript, Next.js, Backend APIs, Web Performance**
 - 🤝 Open to collaborate on: **Open-source and frontend/full-stack projects**
 - ⚡ Fun fact: **I love turning design ideas into working interfaces**
-- 📝 Portfolio / Blog: **[your-website.com](https://your-website.com)**
+- 📝 Portfolio / Blog: **[dhungelshristi.com](https://dhungelshristi.com.np)**
 
 ---
 
